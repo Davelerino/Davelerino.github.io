@@ -15,7 +15,7 @@
     ],
     "countries": [],
     "exclude_payers": false,
-    "weight": 446,
+    "weight": 100,
     "enabled": true,
     "sector": "",
     "exclusivity": "none"
